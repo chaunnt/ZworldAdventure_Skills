@@ -10,5 +10,9 @@
   "cach-quan-ly-du-lieu": {
     "title": "Cách quản lý dữ liệu",
     "summary": "Lưu trữ, lập chỉ mục, tra cứu, lọc data khách hàng/đối tác trong kho data private có cấu trúc."
+  },
+  "cach-kiem-tra-ke-toan": {
+    "title": "Cách kiểm tra kế toán",
+    "summary": "Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế."
   }
 }

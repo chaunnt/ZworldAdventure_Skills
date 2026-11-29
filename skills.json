@@ -27,6 +27,14 @@
       "count": 5,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-quan-ly-du-lieu/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-quan-ly-du-lieu/llms.txt"
+    },
+    {
+      "slug": "cach-kiem-tra-ke-toan",
+      "title": "Cách kiểm tra kế toán",
+      "summary": "Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế.",
+      "count": 2,
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/",
+      "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/llms.txt"
     }
   ],
   "skills": [
@@ -137,6 +145,30 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep.prompt.md"
+    },
+    {
+      "name": "cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc",
+      "title": "Lấy số liệu MISA qua connector Dịch vụ công",
+      "category": "cach-kiem-tra-ke-toan",
+      "summary": "[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.",
+      "keywords": "MISA, misaketoan, connector Dịch vụ công, doanh thu tháng, tồn quỹ, công nợ, dashboard kế toán",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc.prompt.md"
+    },
+    {
+      "name": "cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database",
+      "title": "Soát sổ sách nhiều năm khi dữ liệu nằm ở nhiều database",
+      "category": "cach-kiem-tra-ke-toan",
+      "summary": "[Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro.",
+      "keywords": "soát sổ kế toán, rủi ro thuế, nhiều database, đối chiếu số dư, tồn quỹ tiền mặt, báo cáo từng năm",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database.prompt.md"
     }
   ]
 }

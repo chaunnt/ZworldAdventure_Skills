@@ -20,6 +20,8 @@ dùng được với Claude, ChatGPT, Gemini, Codex, Cursor, Copilot...
 | [`cach-quan-ly-du-lieu-quy-trinh-tim-kiem-loc-data-khach-hang`](skills/cach-quan-ly-du-lieu-quy-trinh-tim-kiem-loc-data-khach-hang/SKILL.md) | Cách quản lý dữ liệu | [Quy trình] Tìm/lọc data khách hàng: lấy kho data private → đọc chỉ mục → mở đúng file → lọc → lưu kết quả, không đi tìm lại. |
 | [`cach-quan-ly-du-lieu-tra-cuu-chi-muc-truoc-khi-mo-file`](skills/cach-quan-ly-du-lieu-tra-cuu-chi-muc-truoc-khi-mo-file/SKILL.md) | Cách quản lý dữ liệu | [Đơn lẻ] Đọc catalog.json/structure.json để chọn đúng file, tìm giá trị bằng scripts/search.py; KHÔNG mở từng file để dò. |
 | [`cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep`](skills/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/SKILL.md) | Cách quản lý dữ liệu | [Đơn lẻ] Đọc/lọc Excel DS doanh nghiệp kiểu cơ quan nhà nước: tìm dòng tiêu đề, MST dạng chuỗi, cột công thức ra None. |
+| [`cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc`](skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md) | Cách kiểm tra kế toán | [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ. |
+| [`cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database`](skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md) | Cách kiểm tra kế toán | [Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro. |
 <!-- SKILLS:END -->
 
 ## Cấu trúc

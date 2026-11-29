@@ -33,6 +33,13 @@ Lưu trữ, lập chỉ mục, tra cứu, lọc data khách hàng/đối tác tr
 - [cach-quan-ly-du-lieu-tra-cuu-chi-muc-truoc-khi-mo-file](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-quan-ly-du-lieu-tra-cuu-chi-muc-truoc-khi-mo-file/SKILL.md): [Đơn lẻ] Đọc catalog.json/structure.json để chọn đúng file, tìm giá trị bằng scripts/search.py; KHÔNG mở từng file để dò.
 - [cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/SKILL.md): [Đơn lẻ] Đọc/lọc Excel DS doanh nghiệp kiểu cơ quan nhà nước: tìm dòng tiêu đề, MST dạng chuỗi, cột công thức ra None.
 
+## Cách kiểm tra kế toán
+
+Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế. (2 skill)
+
+- [cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md): [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.
+- [cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md): [Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro.
+
 ## Optional
 
 - [Hướng dẫn cài đặt theo nền tảng](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-skill-ai-da-nen-tang/references/nen-tang.md): Claude, ChatGPT, Gemini, Codex

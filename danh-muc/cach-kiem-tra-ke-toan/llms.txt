@@ -1,0 +1,10 @@
+# Cách kiểm tra kế toán
+
+> Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế.
+
+Mỗi dòng là một skill. Mở SKILL.md của skill phù hợp; chỉ mở references/ khi SKILL.md chỉ dẫn.
+
+## Skills
+
+- [cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md): [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.
+- [cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md): [Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro.

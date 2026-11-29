@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lấy số liệu MISA qua connector Dịch vụ công | Z-World Skills</title>
+<meta name="description" content="[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.">
+<meta name="keywords" content="MISA, misaketoan, connector Dịch vụ công, doanh thu tháng, tồn quỹ, công nợ, dashboard kế toán">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/">
+<link rel="alternate" type="text/plain" title="llms.txt — danh mục cho AI" href="../../llms.txt">
+<link rel="alternate" type="application/json" title="Danh mục skill (JSON)" href="../../skills.json">
+<link rel="sitemap" type="application/xml" href="../../sitemap.xml">
+<link rel="alternate" type="text/markdown" title="SKILL.md" href="SKILL.md">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Z-World Skills">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Lấy số liệu MISA qua connector Dịch vụ công | Z-World Skills">
+<meta property="og:description" content="[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.">
+<meta property="og:url" content="https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../static/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/"}, {"@type": "ListItem", "position": 2, "name": "Cách kiểm tra kế toán", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/"}, {"@type": "ListItem", "position": 3, "name": "Lấy số liệu MISA qua connector Dịch vụ công", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Lấy số liệu MISA qua connector Dịch vụ công", "name": "cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc", "description": "[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.", "abstract": "Lấy số liệu MISA Kế toán (doanh thu, chi phí, thu chi tiền, tồn quỹ, công nợ, nợ quá hạn, top khách hàng) qua connector Dịch vụ công, module MISAKETOAN. Gồm đăng nhập 2FA, liệt kê và chọn đúng database (dữ liệu kế toán), gọi dashboard hai lần, đọc kết quả và các bẫy đã gặp như nhầm database hay dashboard không có tham số kỳ. Dùng khi người dùng hỏi \"báo cáo doanh thu tháng\", \"so sánh doanh thu tháng này tháng trước\", \"số dư tiền mặt\", \"công nợ phải thu\", \"nợ quá hạn\", \"MISA\", \"misaketoan\".", "inLanguage": "vi", "version": "1.0.0", "keywords": "MISA, misaketoan, connector Dịch vụ công, doanh thu tháng, tồn quỹ, công nợ, dashboard kế toán", "url": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/", "isPartOf": {"@type": "WebSite", "name": "Z-World Skills", "url": "https://chaunnt.github.io/ZworldAdventure_Skills/"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md", "encodingFormat": "text/markdown"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">Z-World Skills</a>
+  <nav aria-label="Điều hướng chính"><a href="../../">Trang chủ</a><a href="../../danh-muc/" aria-current="page">Danh mục</a><a href="../../huong-dan.html">Hướng dẫn</a><a href="../../llms.txt">llms.txt</a></nav>
+</div></header>
+<main class="wrap">
+<ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Trang chủ</a></li><li><a href="../../danh-muc/cach-kiem-tra-ke-toan/">Cách kiểm tra kế toán</a></li><li aria-current="page">Lấy số liệu MISA qua connector Dịch vụ công</li></ol>
+<h1>Lấy số liệu MISA qua connector Dịch vụ công</h1>
+<p class="lead">[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.</p>
+<div class="btns">
+  <a class="btn" href="SKILL.md" type="text/markdown">Đọc SKILL.md</a>
+  <a class="btn ghost" href="../../dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc.zip" download>Tải .zip (Claude)</a>
+  <a class="btn ghost" href="../../dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc.prompt.md" download>Tải .prompt.md (ChatGPT, Gemini…)</a>
+</div>
+<section aria-labelledby="h-when"><h2 id="h-when">Khi nào dùng</h2><p>Lấy số liệu MISA Kế toán (doanh thu, chi phí, thu chi tiền, tồn quỹ, công nợ, nợ quá hạn, top khách hàng) qua connector Dịch vụ công, module MISAKETOAN. Gồm đăng nhập 2FA, liệt kê và chọn đúng database (dữ liệu kế toán), gọi dashboard hai lần, đọc kết quả và các bẫy đã gặp như nhầm database hay dashboard không có tham số kỳ. Dùng khi người dùng hỏi &quot;báo cáo doanh thu tháng&quot;, &quot;so sánh doanh thu tháng này tháng trước&quot;, &quot;số dư tiền mặt&quot;, &quot;công nợ phải thu&quot;, &quot;nợ quá hạn&quot;, &quot;MISA&quot;, &quot;misaketoan&quot;.</p></section>
+<div class="grid">
+  <section class="card" aria-labelledby="h-order"><h2 id="h-order">Thứ tự đọc cho AI</h2><ol><li><a href="POST /MISAKETOAN/user/loginMISAKETOAN"><code>POST /MISAKETOAN/user/loginMISAKETOAN</code></a> — {username, password, twoFACode}. twoFACode là secret key Authenticator, không phải mã 6 số; server tự sinh OTP.</li><li><a href="POST /MISAKETOAN/user/getDatabaseListMISAKETOAN"><code>POST /MISAKETOAN/user/getDatabaseListMISAKETOAN</code></a> — {username} → danh sách database: database_id, database_name, selected, last_active, created_date.</li><li><a href="POST /MISAKETOAN/user/selectDatabaseMISAKETOAN"><code>POST /MISAKETOAN/user/selectDatabaseMISAKETOAN</code></a> — {username, databaseId}. Connector nhớ database đã chọn qua các phiên.</li><li><a href="POST /MISAKETOAN/user/getDashboardMISAKETOAN"><code>POST /MISAKETOAN/user/getDashboardMISAKETOAN</code></a> — {username, branchId?, forceReload?} → tổng quan tài chính.</li></ol></section>
+  <section class="card" aria-labelledby="h-outline"><h2 id="h-outline">Mục lục SKILL.md</h2><ul><li>Các API (module MISAKETOAN, trạng thái 29/11/2026)</li><li>Các bước</li><li>Bẫy đã gặp</li><li>Ví dụ (dữ liệu giả)</li></ul></section>
+  <section class="card" aria-labelledby="h-meta"><h2 id="h-meta">Thông tin</h2><dl class="kv"><dt>Tên kỹ thuật</dt><dd><code>cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc</code></dd><dt>Phiên bản</dt><dd>1.0.0</dd><dt>Danh mục</dt><dd><a href="../../danh-muc/cach-kiem-tra-ke-toan/">Cách kiểm tra kế toán</a></dd><dt>Từ khoá</dt><dd>MISA, misaketoan, connector Dịch vụ công, doanh thu tháng, tồn quỹ, công nợ, dashboard kế toán</dd></dl></section>
+  <section class="card" aria-labelledby="h-files"><h2 id="h-files">Tệp khác trong skill</h2><ul><li><a href="SKILL.md"><code>SKILL.md</code></a></li></ul></section>
+</div>
+</main>
+<footer><div class="wrap">Z-World Skills · <a href="https://github.com/chaunnt/ZworldAdventure_Skills">Mã nguồn GitHub</a> ·
+<a href="../../llms.txt">llms.txt</a> · <a href="../../skills.json">skills.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></div></footer>
+</body>
+</html>
