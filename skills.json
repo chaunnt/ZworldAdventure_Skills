@@ -8,7 +8,7 @@
       "slug": "cach-viet-van-ban",
       "title": "Cách viết văn bản",
       "summary": "Soạn thảo, trình bày, rà soát văn bản: văn bản pháp luật, tài liệu nghiệp vụ, tệp skill cho AI.",
-      "count": 2,
+      "count": 7,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/llms.txt"
     },
@@ -38,6 +38,66 @@
     }
   ],
   "skills": [
+    {
+      "name": "cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do",
+      "title": "Học từ bản người duyệt sửa (chữ đỏ)",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] Học từ bản người duyệt sửa: tách chữ đỏ trong PDF, so diff cấp từ với bản gốc, quy chỗ sửa về nguyên tắc, cập nhật skill.",
+      "keywords": "rút kinh nghiệm, bản sửa, chữ đỏ, so sánh văn bản, diff, người duyệt, nâng cao kỹ năng viết",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do/cach-viet-van-ban-hoc-tu-ban-nguoi-duyet-sua-chu-do.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc",
+      "title": "Năm nguyên tắc lời văn gửi cơ quan nhà nước",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] 5 nguyên tắc lời văn gửi cơ quan nhà nước: vị thế cầu thị, khẳng định có căn cứ, thuật ngữ pháp lý, ngôn ngữ ngân sách, câu đủ thành phần.",
+      "keywords": "văn phong hành chính, công văn gửi Sở, đề xuất, thuyết minh, căn cứ pháp lý, thuật ngữ pháp lý, ngôn ngữ ngân sách",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc/cach-viet-van-ban-nam-nguyen-tac-loi-van-gui-co-quan-nha-nuoc.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc",
+      "title": "Quy trình soạn, sửa hồ sơ đề xuất gửi cơ quan nhà nước",
+      "category": "cach-viet-van-ban",
+      "summary": "[Quy trình] Soạn, sửa bộ hồ sơ đề xuất gửi cơ quan nhà nước: khuôn cơ quan nhận, bố cục, căn cứ, phụ lục báo giá, tô vàng, phiên bản, rút kinh nghiệm.",
+      "keywords": "hồ sơ đề xuất, công văn gửi Sở, thuyết minh, phụ lục báo giá, xã hội hoá, thuê dịch vụ công nghệ thông tin, sẵn có trên thị trường",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban",
+      "title": "Sửa file Word: tô vàng chỗ sửa, chỉ giữ một bản",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] Sửa .docx giữ định dạng, tô vàng chỗ sửa, soát bản in, lưu phiên bản mới vào thư mục dự thảo và xoá bản cũ ngay.",
+      "keywords": "sửa file Word, docx, highlight vàng, python-docx, phiên bản, dự thảo, Google Drive",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban/cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020",
+      "title": "Thể thức văn bản hành chính theo NĐ 30/2020/NĐ-CP",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] Checklist thể thức văn bản hành chính theo NĐ 30/2020/NĐ-CP: Kính gửi, Nơi nhận, ngày tháng, phụ lục, liệt kê, lề, cỡ chữ.",
+      "keywords": "thể thức văn bản hành chính, Nghị định 30/2020/NĐ-CP, công văn, Kính gửi, Nơi nhận, trình bày văn bản, phụ lục",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020/cach-viet-van-ban-the-thuc-van-ban-hanh-chinh-ndcp30-2020.prompt.md"
+    },
     {
       "name": "cach-viet-van-ban-quy-pham-phap-luat-ndcp78-2025",
       "title": "Viết nội dung văn bản quy phạm pháp luật theo NĐ 78/2025/NĐ-CP",
