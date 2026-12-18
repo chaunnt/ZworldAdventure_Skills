@@ -8,7 +8,7 @@
       "slug": "cach-viet-van-ban",
       "title": "Cách viết văn bản",
       "summary": "Soạn thảo, trình bày, rà soát văn bản: văn bản pháp luật, tài liệu nghiệp vụ, tệp skill cho AI.",
-      "count": 8,
+      "count": 9,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/llms.txt"
     },
@@ -81,6 +81,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly",
+      "title": "Soạn bản trình bày phương án kỹ thuật dự án bằng HTML5 in A4",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] Soạn bản trình bày phương án kỹ thuật dự án CNTT bằng HTML5 in A4: khung 11 mục, danh mục căn cứ pháp lý có mức kiểm tra, mã CC dẫn chiếu, 4 trang mẫu.",
+      "keywords": "phương án kỹ thuật, thuyết minh dự án, thiết kế cơ sở, căn cứ pháp lý, dự án công nghệ thông tin, chuyển đổi số, nghị định 45/2026, luật chuyển đổi số, luật an ninh mạng 2025, html5, in a4",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly/cach-viet-van-ban-phuong-an-ky-thuat-du-an-html5-can-cu-phap-ly.prompt.md"
     },
     {
       "name": "cach-viet-van-ban-catalogue-san-pham-html5-in-a4",
