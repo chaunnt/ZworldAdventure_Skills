@@ -8,7 +8,7 @@
       "slug": "cach-viet-van-ban",
       "title": "Cách viết văn bản",
       "summary": "Soạn thảo, trình bày, rà soát văn bản: văn bản pháp luật, tài liệu nghiệp vụ, tệp skill cho AI.",
-      "count": 7,
+      "count": 8,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-viet-van-ban/llms.txt"
     },
@@ -81,6 +81,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc/cach-viet-van-ban-quy-trinh-ho-so-de-xuat-gui-co-quan-nha-nuoc.prompt.md"
+    },
+    {
+      "name": "cach-viet-van-ban-catalogue-san-pham-html5-in-a4",
+      "title": "Soạn tài liệu kiểu catalogue bằng HTML5 in A4",
+      "category": "cach-viet-van-ban",
+      "summary": "[Đơn lẻ] Soạn catalogue, brochure sản phẩm bằng HTML5 in A4: 2 màu vàng + xanh, chữ Be Vietnam Pro/Roboto, lề 18,5mm, thư viện khối và file mẫu.",
+      "keywords": "catalogue, brochure, hồ sơ năng lực, tài liệu giới thiệu sản phẩm, design spec, html5, in a4, pdf, bố cục, bảng màu",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-catalogue-san-pham-html5-in-a4/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-viet-van-ban-catalogue-san-pham-html5-in-a4/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-catalogue-san-pham-html5-in-a4/cach-viet-van-ban-catalogue-san-pham-html5-in-a4.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-viet-van-ban-catalogue-san-pham-html5-in-a4/cach-viet-van-ban-catalogue-san-pham-html5-in-a4.prompt.md"
     },
     {
       "name": "cach-viet-van-ban-sua-file-word-to-vang-phan-sua-giu-mot-ban",
