@@ -35,6 +35,14 @@
       "count": 2,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/llms.txt"
+    },
+    {
+      "slug": "cach-tra-cuu-thong-tin",
+      "title": "Cách tra cứu thông tin",
+      "summary": "Tìm, đối chiếu và lập bảng thông tin công khai (liên hệ cơ quan nhà nước, danh bạ theo tỉnh) có nguồn và ngày đọc.",
+      "count": 1,
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-tra-cuu-thong-tin/",
+      "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-tra-cuu-thong-tin/llms.txt"
     }
   ],
   "skills": [
@@ -229,6 +237,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database.prompt.md"
+    },
+    {
+      "name": "cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh",
+      "title": "Tìm email, điện thoại cơ quan nhà nước 34 tỉnh, thành",
+      "category": "cach-tra-cuu-thong-tin",
+      "summary": "[Đơn lẻ] Lập bảng email/SĐT cơ quan nhà nước 34 tỉnh: tìm danh sách tổng hợp trước, đọc footer cổng bằng WebFetch, chia 4 nhóm tỉnh chạy song song, ghi nguồn.",
+      "keywords": "email cơ quan nhà nước, 34 tỉnh, PC08, phòng CSGT, công an tỉnh, footer, đường dây nóng",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh.prompt.md"
     }
   ]
 }

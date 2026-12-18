@@ -27,6 +27,7 @@ dùng được với Claude, ChatGPT, Gemini, Codex, Cursor, Copilot...
 | [`cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep`](skills/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/SKILL.md) | Cách quản lý dữ liệu | [Đơn lẻ] Đọc/lọc Excel DS doanh nghiệp kiểu cơ quan nhà nước: tìm dòng tiêu đề, MST dạng chuỗi, cột công thức ra None. |
 | [`cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc`](skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md) | Cách kiểm tra kế toán | [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ. |
 | [`cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database`](skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md) | Cách kiểm tra kế toán | [Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro. |
+| [`cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh`](skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/SKILL.md) | Cách tra cứu thông tin | [Đơn lẻ] Lập bảng email/SĐT cơ quan nhà nước 34 tỉnh: tìm danh sách tổng hợp trước, đọc footer cổng bằng WebFetch, chia 4 nhóm tỉnh chạy song song, ghi nguồn. |
 <!-- SKILLS:END -->
 
 ## Cấu trúc

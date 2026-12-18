@@ -1,0 +1,9 @@
+# Cách tra cứu thông tin
+
+> Tìm, đối chiếu và lập bảng thông tin công khai (liên hệ cơ quan nhà nước, danh bạ theo tỉnh) có nguồn và ngày đọc.
+
+Mỗi dòng là một skill. Mở SKILL.md của skill phù hợp; chỉ mở references/ khi SKILL.md chỉ dẫn.
+
+## Skills
+
+- [cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/SKILL.md): [Đơn lẻ] Lập bảng email/SĐT cơ quan nhà nước 34 tỉnh: tìm danh sách tổng hợp trước, đọc footer cổng bằng WebFetch, chia 4 nhóm tỉnh chạy song song, ghi nguồn.

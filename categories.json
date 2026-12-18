@@ -14,5 +14,9 @@
   "cach-kiem-tra-ke-toan": {
     "title": "Cách kiểm tra kế toán",
     "summary": "Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế."
+  },
+  "cach-tra-cuu-thong-tin": {
+    "title": "Cách tra cứu thông tin",
+    "summary": "Tìm, đối chiếu và lập bảng thông tin công khai (liên hệ cơ quan nhà nước, danh bạ theo tỉnh) có nguồn và ngày đọc."
   }
 }
