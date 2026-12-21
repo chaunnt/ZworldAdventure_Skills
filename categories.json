@@ -18,5 +18,9 @@
   "cach-tra-cuu-thong-tin": {
     "title": "Cách tra cứu thông tin",
     "summary": "Tìm, đối chiếu và lập bảng thông tin công khai (liên hệ cơ quan nhà nước, danh bạ theo tỉnh) có nguồn và ngày đọc."
+  },
+  "cach-lap-trinh": {
+    "title": "Cách lập trình",
+    "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê."
   }
 }
