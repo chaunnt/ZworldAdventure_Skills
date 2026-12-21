@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 2,
+      "count": 3,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -305,6 +305,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau",
+      "title": "Thêm chế độ demo (isDemoMode) cho web React",
+      "category": "cach-lap-trinh",
+      "summary": "[Đơn lẻ] Thêm isDemoMode cho web React: model dữ liệu mẫu theo field frontend dùng, CommonApiResponseModel làm vỏ response, service trả bản gộp thay vì gọi API.",
+      "keywords": "isDemoMode, demo mode, dữ liệu mẫu, mock API, model, demoDataItem, demoDataList, CommonApiResponseModel, React, services",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.prompt.md"
     }
   ]
 }

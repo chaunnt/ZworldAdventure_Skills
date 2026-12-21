@@ -33,6 +33,7 @@ Repo này là thư viện **skill** theo chuẩn Agent Skills. Đọc từ nông
 | [`cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh`](skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/SKILL.md) | Cách tra cứu thông tin | [Đơn lẻ] Lập bảng email/SĐT cơ quan nhà nước 34 tỉnh: tìm danh sách tổng hợp trước, đọc footer cổng bằng WebFetch, chia 4 nhóm tỉnh chạy song song, ghi nguồn. |
 | [`cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web`](skills/cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web/SKILL.md) | Cách lập trình | [Quy trình] Tính năng qua 2 repo: xác định repo web, sửa backend + API advanceUser, tách tab con, bảng có lọc, build, mở 2 PR trỏ nhau. |
 | [`cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram`](skills/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram/SKILL.md) | Cách lập trình | [Đơn lẻ] Thêm API advanceUser lọc theo trạm đăng nhập: ép stationId ở manager, chặn bản ghi trạm khác, migrate cột stationId và điền lại dữ liệu cũ. |
+| [`cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau`](skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/SKILL.md) | Cách lập trình | [Đơn lẻ] Thêm isDemoMode cho web React: model dữ liệu mẫu theo field frontend dùng, CommonApiResponseModel làm vỏ response, service trả bản gộp thay vì gọi API. |
 <!-- SKILLS:END -->
 
 ## Quy trình làm việc chung
