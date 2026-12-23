@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết nối tài khoản dịch vụ qua credentialHash | Z-World Skills</title>
+<meta name="description" content="[Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.">
+<meta name="keywords" content="credentialHash, CredentialVault, form đăng nhập chung, kết nối tài khoản, consent, LOGIN_REQUIRED, connector Dịch vụ công">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/">
+<link rel="alternate" type="text/plain" title="llms.txt — danh mục cho AI" href="../../llms.txt">
+<link rel="alternate" type="application/json" title="Danh mục skill (JSON)" href="../../skills.json">
+<link rel="sitemap" type="application/xml" href="../../sitemap.xml">
+<link rel="alternate" type="text/markdown" title="SKILL.md" href="SKILL.md">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Z-World Skills">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Kết nối tài khoản dịch vụ qua credentialHash | Z-World Skills">
+<meta property="og:description" content="[Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.">
+<meta property="og:url" content="https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../static/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/"}, {"@type": "ListItem", "position": 2, "name": "Cách tổ chức công việc", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-to-chuc-cong-viec/"}, {"@type": "ListItem", "position": 3, "name": "Kết nối tài khoản dịch vụ qua credentialHash", "item": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Kết nối tài khoản dịch vụ qua credentialHash", "name": "cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash", "description": "[Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.", "abstract": "Luồng chuẩn để agent xin, lưu và dùng tài khoản của người dùng cho các module của connector Dịch vụ công (MISA, VMG, BHXH...) mà không bao giờ cầm mật khẩu. Agent tạo link form đăng nhập chung dùng 1 lần, người dùng tự nhập và đồng ý uỷ quyền, server lưu mã hoá rồi trả credentialHash; agent gọi API nghiệp vụ bằng credentialHash thay cho tài khoản. Dùng khi API trả lỗi \"LOGIN_REQUIRED\", \"SAVED_CREDENTIAL_REJECTED\", \"CREDENTIAL_HASH_NOT_FOUND\", khi cần kết nối tài khoản một dịch vụ, hoặc khi người dùng định gửi mật khẩu trong chat.", "inLanguage": "vi", "version": "1.0.0", "keywords": "credentialHash, CredentialVault, form đăng nhập chung, kết nối tài khoản, consent, LOGIN_REQUIRED, connector Dịch vụ công", "url": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/", "isPartOf": {"@type": "WebSite", "name": "Z-World Skills", "url": "https://chaunnt.github.io/ZworldAdventure_Skills/"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/SKILL.md", "encodingFormat": "text/markdown"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">Z-World Skills</a>
+  <nav aria-label="Điều hướng chính"><a href="../../">Trang chủ</a><a href="../../danh-muc/" aria-current="page">Danh mục</a><a href="../../huong-dan.html">Hướng dẫn</a><a href="../../llms.txt">llms.txt</a></nav>
+</div></header>
+<main class="wrap">
+<ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Trang chủ</a></li><li><a href="../../danh-muc/cach-to-chuc-cong-viec/">Cách tổ chức công việc</a></li><li aria-current="page">Kết nối tài khoản dịch vụ qua credentialHash</li></ol>
+<h1>Kết nối tài khoản dịch vụ qua credentialHash</h1>
+<p class="lead">[Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.</p>
+<div class="btns">
+  <a class="btn" href="SKILL.md" type="text/markdown">Đọc SKILL.md</a>
+  <a class="btn ghost" href="../../dist/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash.zip" download>Tải .zip (Claude)</a>
+  <a class="btn ghost" href="../../dist/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash.prompt.md" download>Tải .prompt.md (ChatGPT, Gemini…)</a>
+</div>
+<section aria-labelledby="h-when"><h2 id="h-when">Khi nào dùng</h2><p>Luồng chuẩn để agent xin, lưu và dùng tài khoản của người dùng cho các module của connector Dịch vụ công (MISA, VMG, BHXH...) mà không bao giờ cầm mật khẩu. Agent tạo link form đăng nhập chung dùng 1 lần, người dùng tự nhập và đồng ý uỷ quyền, server lưu mã hoá rồi trả credentialHash; agent gọi API nghiệp vụ bằng credentialHash thay cho tài khoản. Dùng khi API trả lỗi &quot;LOGIN_REQUIRED&quot;, &quot;SAVED_CREDENTIAL_REJECTED&quot;, &quot;CREDENTIAL_HASH_NOT_FOUND&quot;, khi cần kết nối tài khoản một dịch vụ, hoặc khi người dùng định gửi mật khẩu trong chat.</p></section>
+<div class="grid">
+  <section class="card" aria-labelledby="h-order"><h2 id="h-order">Thứ tự đọc cho AI</h2><ol><li><a href="POST /CredentialVault/user/getModuleListCredentialVault"><code>POST /CredentialVault/user/getModuleListCredentialVault</code></a> — {} → các module hỗ trợ và các ô người dùng sẽ nhập.</li><li><a href="POST /CredentialVault/user/createLoginLinkCredentialVault"><code>POST /CredentialVault/user/createLoginLinkCredentialVault</code></a> — {moduleName, username?} → loginUrl (link dùng 1 lần, hết hạn 30 phút) và linkId. Truyền username thì form khoá sẵn ô đó.</li><li><a href="POST /CredentialVault/user/getLoginLinkResultCredentialVault"><code>POST /CredentialVault/user/getLoginLinkResultCredentialVault</code></a> — {linkId} → linkStatus PENDING / COMPLETED (kèm credentialHash) / EXPIRED.</li><li><a href="POST /CredentialVault/user/getSavedAccountListCredentialVault"><code>POST /CredentialVault/user/getSavedAccountListCredentialVault</code></a> — {moduleName?} → credentialHash, moduleName, username, accountStatus (ACTIVE/REJECTED). Không trả mật khẩu.</li><li><a href="POST /CredentialVault/user/deleteSavedAccountCredentialVault"><code>POST /CredentialVault/user/deleteSavedAccountCredentialVault</code></a> — {credentialHash}. Hỏi người dùng trước khi gọi.</li></ol></section>
+  <section class="card" aria-labelledby="h-outline"><h2 id="h-outline">Mục lục SKILL.md</h2><ul><li>Các API (module CredentialVault, trạng thái 23/12/2026)</li><li>Các bước</li><li>Đặc điểm cần biết</li><li>Module đã chuyển sang luồng này</li><li>Cho người lập trình thêm module mới</li><li>Ví dụ (dữ liệu giả)</li></ul></section>
+  <section class="card" aria-labelledby="h-meta"><h2 id="h-meta">Thông tin</h2><dl class="kv"><dt>Tên kỹ thuật</dt><dd><code>cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash</code></dd><dt>Phiên bản</dt><dd>1.0.0</dd><dt>Danh mục</dt><dd><a href="../../danh-muc/cach-to-chuc-cong-viec/">Cách tổ chức công việc</a></dd><dt>Từ khoá</dt><dd>credentialHash, CredentialVault, form đăng nhập chung, kết nối tài khoản, consent, LOGIN_REQUIRED, connector Dịch vụ công</dd></dl></section>
+  <section class="card" aria-labelledby="h-files"><h2 id="h-files">Tệp khác trong skill</h2><ul><li><a href="SKILL.md"><code>SKILL.md</code></a></li></ul></section>
+</div>
+</main>
+<footer><div class="wrap">Z-World Skills · <a href="https://github.com/chaunnt/ZworldAdventure_Skills">Mã nguồn GitHub</a> ·
+<a href="../../llms.txt">llms.txt</a> · <a href="../../skills.json">skills.json</a> · <a href="../../sitemap.xml">sitemap.xml</a></div></footer>
+</body>
+</html>

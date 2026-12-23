@@ -16,7 +16,7 @@
       "slug": "cach-to-chuc-cong-viec",
       "title": "Cách tổ chức công việc",
       "summary": "Chia việc phức tạp thành skill nhỏ, ghi lại kinh nghiệm, thao tác Git/repo an toàn để không phải tìm hiểu lại từ đầu.",
-      "count": 2,
+      "count": 3,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-to-chuc-cong-viec/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-to-chuc-cong-viec/llms.txt"
     },
@@ -32,7 +32,7 @@
       "slug": "cach-kiem-tra-ke-toan",
       "title": "Cách kiểm tra kế toán",
       "summary": "Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế.",
-      "count": 2,
+      "count": 3,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-kiem-tra-ke-toan/llms.txt"
     },
@@ -187,6 +187,18 @@
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-to-chuc-cong-viec-clone-push-repo-github-nong-an-toan/cach-to-chuc-cong-viec-clone-push-repo-github-nong-an-toan.prompt.md"
     },
     {
+      "name": "cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash",
+      "title": "Kết nối tài khoản dịch vụ qua credentialHash",
+      "category": "cach-to-chuc-cong-viec",
+      "summary": "[Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.",
+      "keywords": "credentialHash, CredentialVault, form đăng nhập chung, kết nối tài khoản, consent, LOGIN_REQUIRED, connector Dịch vụ công",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash.prompt.md"
+    },
+    {
       "name": "cach-quan-ly-du-lieu-luu-ket-qua-loc-va-du-lieu-tam",
       "title": "Lưu kết quả lọc và dữ liệu tạm",
       "category": "cach-quan-ly-du-lieu",
@@ -245,6 +257,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep/cach-quan-ly-du-lieu-doc-excel-danh-sach-doanh-nghiep.prompt.md"
+    },
+    {
+      "name": "cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash",
+      "title": "Lấy số liệu MISA bằng credentialHash",
+      "category": "cach-kiem-tra-ke-toan",
+      "summary": "[Đơn lẻ] Lấy số MISA qua connector Dịch vụ công bằng credentialHash (bản mới, không mật khẩu): kết nối qua form chung, chọn đúng sổ, dashboard theo kỳ.",
+      "keywords": "MISA, misaketoan, credentialHash, connector Dịch vụ công, doanh thu, tồn quỹ, công nợ, dashboard kế toán",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash.prompt.md"
     },
     {
       "name": "cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc",

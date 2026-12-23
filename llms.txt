@@ -25,10 +25,11 @@ Soạn thảo, trình bày, rà soát văn bản: văn bản pháp luật, tài 
 
 ## Cách tổ chức công việc
 
-Chia việc phức tạp thành skill nhỏ, ghi lại kinh nghiệm, thao tác Git/repo an toàn để không phải tìm hiểu lại từ đầu. (2 skill)
+Chia việc phức tạp thành skill nhỏ, ghi lại kinh nghiệm, thao tác Git/repo an toàn để không phải tìm hiểu lại từ đầu. (3 skill)
 
 - [cach-to-chuc-cong-viec-chia-nho-viec-va-ghi-kinh-nghiem-skill](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-chia-nho-viec-va-ghi-kinh-nghiem-skill/SKILL.md): [Quy trình] Gốc của mọi việc: tra skill có sẵn, chia việc lớn thành skill đơn lẻ + skill quy trình, ghi kinh nghiệm lại vào repo.
 - [cach-to-chuc-cong-viec-clone-push-repo-github-nong-an-toan](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-clone-push-repo-github-nong-an-toan/SKILL.md): [Đơn lẻ] Clone repo GitHub depth 3, kiểm tra public/private trước khi lưu data, commit + push an toàn từ bản clone nông.
+- [cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-to-chuc-cong-viec-ket-noi-tai-khoan-qua-credential-hash/SKILL.md): [Đơn lẻ] Kết nối tài khoản qua connector Dịch vụ công: tạo link form chung, người dùng tự nhập, lấy credentialHash, gọi API bằng hash; không hỏi mật khẩu.
 
 ## Cách quản lý dữ liệu
 
@@ -42,8 +43,9 @@ Lưu trữ, lập chỉ mục, tra cứu, lọc data khách hàng/đối tác tr
 
 ## Cách kiểm tra kế toán
 
-Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế. (2 skill)
+Lấy số liệu kế toán (MISA...) qua connector, soát sổ nhiều năm/nhiều database, tìm điểm bất thường và rủi ro thuế. (3 skill)
 
+- [cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-bang-credential-hash/SKILL.md): [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công bằng credentialHash (bản mới, không mật khẩu): kết nối qua form chung, chọn đúng sổ, dashboard theo kỳ.
 - [cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-lay-so-lieu-misa-qua-connector-dvc/SKILL.md): [Đơn lẻ] Lấy số MISA qua connector Dịch vụ công: login 2FA, chọn đúng database, gọi dashboard 2 lần, đọc item_code; bẫy nhầm sổ, không có tham số kỳ.
 - [cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-kiem-tra-ke-toan-quy-trinh-soat-so-nhieu-nam-nhieu-database/SKILL.md): [Quy trình] Soát sổ kế toán nhiều năm, nhiều database: chạy thử nhỏ, chia phiên theo lịch, đối chiếu đầu/cuối kỳ liên sổ, truy tới tháng, chốt báo cáo rủi ro.
 
