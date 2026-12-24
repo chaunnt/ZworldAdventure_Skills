@@ -6,6 +6,7 @@ Mỗi dòng là một skill. Mở SKILL.md của skill phù hợp; chỉ mở re
 
 ## Skills
 
+- [cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/SKILL.md): [Đơn lẻ] Airbnb host qua wrapper Dịch vụ công: đăng nhập trình duyệt VPS, OTP qua Gmail, nhập cookie hoặc fetchScript; xem, sửa giá, giá thông minh.
 - [cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh/SKILL.md): [Đơn lẻ] Liệt kê app CapRover (tên, domain, repo, nhánh) qua wrapper Dịch vụ công bằng credentialHash; API v2 login + appDefinitions, bỏ secret.
 - [cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web/SKILL.md): [Quy trình] Tính năng qua 2 repo: xác định repo web, sửa backend + API advanceUser, tách tab con, bảng có lọc, build, mở 2 PR trỏ nhau.
 - [cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram](https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram/SKILL.md): [Đơn lẻ] Thêm API advanceUser lọc theo trạm đăng nhập: ép stationId ở manager, chặn bản ghi trạm khác, migrate cột stationId và điền lại dữ liệu cũ.
