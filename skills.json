@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 6,
+      "count": 7,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -353,6 +353,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem",
+      "title": "Tra thông tin giao thông qua tài khoản VNeTraffic (wrapper Dịch vụ công)",
+      "category": "cach-lap-trinh",
+      "summary": "[Đơn lẻ] VNeTraffic qua wrapper Dịch vụ công: CCCD + mật khẩu (+ passcode) bằng credentialHash; phạt nguội, vi phạm, GPLX, xe, đăng kiểm, bảo hiểm; HTTP thẳng.",
+      "keywords": "VNeTraffic, eTraffic, phạt nguội, GPLX, bằng lái, đăng kiểm, bảo hiểm xe, CCCD, passcode, credentialHash, connector Dịch vụ công, Firebase, GMS checkin, protobuf",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem/cach-lap-trinh-wrapper-vnetraffic-phat-nguoi-gplx-xe-bao-hiem.prompt.md"
     },
     {
       "name": "cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi",
