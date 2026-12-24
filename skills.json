@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 8,
+      "count": 9,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -317,6 +317,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao",
+      "title": "Chọn cách thao tác Airbnb theo thứ tự ưu tiên",
+      "category": "cach-lap-trinh",
+      "summary": "[Quy trình] Chọn cách thao tác Airbnb rẻ token nhất: API + đăng nhập server/máy ảo, Claude in Chrome chạy script, trình duyệt desktop, cuối cùng máy ảo tay.",
+      "keywords": "Airbnb, thứ tự ưu tiên, tiết kiệm token, Claude in Chrome, javascript_tool, fetchScript, probeLoginScript, CDP, máy ảo, VPS, trình duyệt desktop, CredentialVault, consent, getOperationGuidelineViaRemoteVPS",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao/cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao.prompt.md"
     },
     {
       "name": "cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh",
