@@ -51,6 +51,8 @@ Bẫy khi code:
 - Server tự khởi động lại hoặc deploy lại: lúc start phải nạp lại mọi bot ACTIVE. Muốn nạp được thì file registry phải giữ apikey + credentialHash (mã hoá bằng khoá server), vì kho tài khoản mã hoá theo apikey.
 - Chạy nhiều instance cùng lúc thì chỉ 1 instance được lấy tin của 1 bot (tắt bằng `ZALO_BOT_GROUP_POLLING_ENABLED=false`), nếu không tin bị chia nhau.
 
+Kinh nghiệm chạy thật (404 của getWebhookInfo, chatId nhóm, chẩn đoán qua log): `references/kinh-nghiem-chay-that-zalo-bot-api-webhook-404-nhom-zgr.md`.
+
 ## Vị trí code trong backend connector
 
 `ThirdParty/ZaloBotPlatform/ZaloBotPlatformAPI.js` (request HTTP), `API/ZaloBotGroup/` (route, manager, `ZaloBotGroupFunctions.js` vòng lấy tin + lưu hội thoại, `resourceAccess/ZaloBotGroupLocalStorage.js` file mã hoá trong `running/ZaloBotGroup/`, `cronjob/ZaloBotGroupCronjob.js` gọi từ `app.js`). Thử offline không gọi Zalo thật: tool `api-mcp/kiem_thu_module_zalo_bot_group_voi_zalo_bot_api_gia_lap_khong_goi_that.js` trong kho Vault.
