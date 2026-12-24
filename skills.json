@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 3,
+      "count": 4,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -305,6 +305,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh/cach-tra-cuu-thong-tin-email-co-quan-nha-nuoc-34-tinh.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh",
+      "title": "Lấy danh sách app CapRover qua wrapper Dịch vụ công",
+      "category": "cach-lap-trinh",
+      "summary": "[Đơn lẻ] Liệt kê app CapRover (tên, domain, repo, nhánh) qua wrapper Dịch vụ công bằng credentialHash; API v2 login + appDefinitions, bỏ secret.",
+      "keywords": "CapRover, captain, appDefinitions, x-captain-auth, repoInfo, domain, nhánh deploy, wrapper API, credentialHash, connector Dịch vụ công",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh/cach-lap-trinh-wrapper-caprover-danh-sach-app-domain-repo-nhanh.prompt.md"
     },
     {
       "name": "cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web",
