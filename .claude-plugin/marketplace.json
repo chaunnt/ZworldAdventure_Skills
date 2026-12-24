@@ -39,6 +39,7 @@
         "./skills/cach-lap-trinh-quy-trinh-thong-ke-theo-tram-backend-va-web",
         "./skills/cach-lap-trinh-them-api-advanceuser-gioi-han-du-lieu-theo-tram",
         "./skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau",
+        "./skills/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi",
         "./skills/cach-lap-trinh-wrapper-zalo-oa-dang-bai-broadcast-tin-nhan"
       ]
     }

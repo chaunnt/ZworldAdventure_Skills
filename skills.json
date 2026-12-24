@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 5,
+      "count": 6,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -353,6 +353,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau/cach-lap-trinh-them-che-do-demo-mode-web-react-model-du-lieu-mau.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi",
+      "title": "Zalo Bot nhóm: lấy tin định kỳ và trả lời qua wrapper Dịch vụ công",
+      "category": "cach-lap-trinh",
+      "summary": "[Đơn lẻ] Zalo Bot qua wrapper Dịch vụ công: kết nối bot bằng credentialHash, tự nạp khi khởi động, getUpdates lưu nhóm ra file, đọc tin, trạng thái, trả lời.",
+      "keywords": "Zalo Bot, Zalo Bot Platform, bot-api.zaloplatforms.com, getUpdates, long polling, webhook, sendMessage, nhóm Zalo, chat_type GROUP, ZaloBotGroup, credentialHash, connector Dịch vụ công",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi/cach-lap-trinh-wrapper-zalo-bot-nhom-lay-tin-dinh-ky-va-tra-loi.prompt.md"
     },
     {
       "name": "cach-lap-trinh-wrapper-zalo-oa-dang-bai-broadcast-tin-nhan",
