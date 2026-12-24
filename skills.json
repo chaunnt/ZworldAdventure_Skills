@@ -48,7 +48,7 @@
       "slug": "cach-lap-trinh",
       "title": "Cách lập trình",
       "summary": "Thêm tính năng cho backend Node.js (Hapi, Joi, knex) và web quản lý React (antd): API theo vai trò, migrate bảng, màn hình thống kê.",
-      "count": 9,
+      "count": 10,
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/",
       "llms_txt": "https://chaunnt.github.io/ZworldAdventure_Skills/danh-muc/cach-lap-trinh/llms.txt"
     }
@@ -317,6 +317,18 @@
       "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/",
       "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia.zip",
       "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia/cach-lap-trinh-wrapper-airbnb-host-dang-nhap-vps-otp-gmail-gia.prompt.md"
+    },
+    {
+      "name": "cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen",
+      "title": "Airbnb: server tự giữ phiên bằng trình duyệt headless + form ủy quyền",
+      "category": "cach-lap-trinh",
+      "summary": "[Đơn lẻ] Airbnb: server chạy request trong trình duyệt headless khi bị 403, form ủy quyền chỉ lưu email, API nhận credentialHash.",
+      "keywords": "Airbnb, Puppeteer, headless, DataDome, 403, fetch trong trình duyệt, giữ phiên, CredentialVault, credentialHash, consent, form ủy quyền, captcha, connector Dịch vụ công",
+      "version": "1.0.0",
+      "skill_md": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen/SKILL.md",
+      "page": "https://chaunnt.github.io/ZworldAdventure_Skills/skills/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen/",
+      "claude_zip": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen.zip",
+      "prompt_md": "https://chaunnt.github.io/ZworldAdventure_Skills/dist/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen/cach-lap-trinh-airbnb-server-giu-phien-trinh-duyet-form-uy-quyen.prompt.md"
     },
     {
       "name": "cach-lap-trinh-chon-cach-thao-tac-airbnb-api-chrome-may-ao",
