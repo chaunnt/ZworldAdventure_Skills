@@ -7,7 +7,7 @@ metadata:
   language: vi
   category: cach-lap-trinh
   level: don-le
-  summary: "[Đơn lẻ] Cầu nối swagger → MCP: cache swagger, resolve $ref chống vòng, tiền tố path, phân loại đọc/ghi/xoá, chuyển tiếp kèm token, ẩn tag thanh toán, giới hạn 1 MB."
+  summary: "[Đơn lẻ] Cầu nối swagger → MCP: cache swagger, resolve $ref chống vòng, tiền tố path, phân loại đọc/ghi/xoá, chuyển tiếp kèm token, ẩn tag thanh toán."
   keywords: "swagger, OpenAPI, hapi-swagger, MCP bridge, cầu nối API, không wrapper, $ref, search_api, get_api_schema, call_api_read, chuyển tiếp token"
 ---
 

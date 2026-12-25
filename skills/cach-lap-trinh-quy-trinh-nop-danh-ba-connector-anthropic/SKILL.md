@@ -1,5 +1,5 @@
 ---
-name: cach-lap-trinh-quy-trinh-chuan-bi-nop-danh-ba-connector-anthropic
+name: cach-lap-trinh-quy-trinh-nop-danh-ba-connector-anthropic
 description: Quy trình rà và sửa một MCP server để nộp danh bạ connector của Anthropic (claude.ai/directory/manage) - tách tool đọc/ghi, annotation, mô tả trung tính, OAuth, cầu nối API, soạn hồ sơ nộp. Dùng khi chủ connector muốn đăng ký làm nhà cung cấp MCP trên Claude.
 license: Xem LICENSE ở thư mục gốc repo
 metadata:
@@ -8,7 +8,7 @@ metadata:
   category: cach-lap-trinh
   level: quy-trinh
   uses: "cach-lap-trinh-oauth-mcp-connector-claude-dcr-cimd-pkce, cach-lap-trinh-cau-noi-swagger-thanh-mcp-khong-viet-wrapper, cach-to-chuc-cong-viec-clone-push-repo-github-nong-an-toan"
-  summary: "[Quy trình] Chuẩn bị nộp danh bạ connector Anthropic: tách call_api đọc/ghi/xoá, title + hint, tên ≤64, mô tả trung tính, OAuth, ẩn API chuyển tiền, test, PR, hồ sơ nộp."
+  summary: "[Quy trình] Nộp danh bạ connector Anthropic: tách call_api đọc/ghi/xoá, title + hint, tên ≤64, mô tả trung tính, OAuth, ẩn API chuyển tiền, PR, hồ sơ."
   keywords: "Anthropic connector directory, nộp connector, review criteria, readOnlyHint, destructiveHint, title, tách tool đọc ghi, prompt injection, test account, privacy policy"
 ---
 
